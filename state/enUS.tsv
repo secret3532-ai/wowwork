@@ -130,6 +130,7 @@ buffers.lua	Always Start at Top	Always Start at Top
 buffers.lua	Any	Any
 buffers.lua	Aura Buffer	Aura Buffer
 buffers.lua	Auras	Auras
+buffers.lua	Auras are not available.	Auras are not available.
 buffers.lua	Big Defensive	Big Defensive
 buffers.lua	Buffers	Buffers
 buffers.lua	Cancelable	Cancelable
@@ -155,6 +156,7 @@ buffers.lua	Only	Only
 buffers.lua	Only My Auras	Only My Auras
 buffers.lua	Pet Buffs	Pet Buffs
 buffers.lua	Pet Debuffs	Pet Debuffs
+buffers.lua	Player Auras	Player Auras
 buffers.lua	Player Buffs	Player Buffs
 buffers.lua	Player Debuffs	Player Debuffs
 buffers.lua	Previous Buffer	Previous Buffer
@@ -164,6 +166,7 @@ buffers.lua	Shown on Raid Frames in Combat	Shown on Raid Frames in Combat
 buffers.lua	Sounds When Opening and Closing	Sounds When Opening and Closing
 buffers.lua	Sources	Sources
 buffers.lua	Speak Description	Speak Description
+buffers.lua	Speak Player Auras	Speak Player Auras
 buffers.lua	Speak Time Remaining	Speak Time Remaining
 buffers.lua	Static Buffer	Static Buffer
 buffers.lua	Target Buffs	Target Buffs
@@ -294,8 +297,11 @@ errors.lua	Repeat Delay	Repeat Delay
 errors.lua	Show All Known Errors	Show All Known Errors
 errors.lua	Speech and Sound	Speech and Sound
 groupHealth.lua	Announce Deaths	Announce Deaths
+groupHealth.lua	Announce Dispellable Debuffs	Announce Dispellable Debuffs
 groupHealth.lua	Announce Full Health	Announce Full Health
 groupHealth.lua	Damage Dealers	Damage Dealers
+groupHealth.lua	Dispellable Debuffs	Dispellable Debuffs
+groupHealth.lua	Dispellable debuffs unavailable here	Dispellable debuffs unavailable here
 groupHealth.lua	Group %d	Group %d
 groupHealth.lua	Group Health Monitor	Group Health Monitor
 groupHealth.lua	Group health monitor unavailable here	Group health monitor unavailable here
@@ -303,6 +309,7 @@ groupHealth.lua	Healers	Healers
 groupHealth.lua	Include Yourself	Include Yourself
 groupHealth.lua	No Role	No Role
 groupHealth.lua	Nobody to watch	Nobody to watch
+groupHealth.lua	Number First	Number First
 groupHealth.lua	Raid Groups	Raid Groups
 groupHealth.lua	Repeat Below (percent)	Repeat Below (percent)
 groupHealth.lua	Repeat Every (seconds, 0 is off)	Repeat Every (seconds, 0 is off)
@@ -377,6 +384,7 @@ misc.lua	Pawn: %s, %s	Pawn: %s, %s
 misc.lua	Quality	Quality
 misc.lua	Slot %d of %d:	Slot %d of %d:
 misc.lua	Tooltip	Tooltip
+misc.lua	WowVision's keys do not work yet, because the game is not set to run custom scripts. Close the game, run the WowVision Updater, then start the game again.	WowVision's keys do not work yet, because the game is not set to run custom scripts. Close the game, run the WowVision Updater, then start the game again.
 misc.lua	big upgrade	big upgrade
 misc.lua	over %s	over %s
 misc.lua	same	same
@@ -578,6 +586,7 @@ navigation.lua	En route to %s, waypoint %d of %d	En route to %s, waypoint %d of 
 navigation.lua	End of route	End of route
 navigation.lua	Entry Points	Entry Points
 navigation.lua	Environmental Alerts	Environmental Alerts
+navigation.lua	Every 10	Every 10
 navigation.lua	Facing Unit	Facing Unit
 navigation.lua	Fall Detection	Fall Detection
 navigation.lua	Falling	Falling
@@ -601,6 +610,7 @@ navigation.lua	Impeded	Impeded
 navigation.lua	In the activation area. Keep walking straight ahead; only a map change confirms the transition. The route stays on until then.	In the activation area. Keep walking straight ahead; only a map change confirms the transition. The route stays on until then.
 navigation.lua	In the tram toward %s	In the tram toward %s
 navigation.lua	Indoors Alert	Indoors Alert
+navigation.lua	Keep walking straight on; the route goes on by itself after the transition	Keep walking straight on; the route goes on by itself after the transition
 navigation.lua	Key	Key
 navigation.lua	Last network point; the last stretch is unchecked, move carefully	Last network point; the last stretch is unchecked, move carefully
 navigation.lua	Long Range	Long Range
@@ -612,6 +622,7 @@ navigation.lua	Medium Range	Medium Range
 navigation.lua	Minimum Arrival Distance for WowNav Waypoints (0 = Their Own)	Minimum Arrival Distance for WowNav Waypoints (0 = Their Own)
 navigation.lua	Mostly Blocked	Mostly Blocked
 navigation.lua	NPC or mob	NPC or mob
+navigation.lua	Name What I Bump Into	Name What I Bump Into
 navigation.lua	Nameplate position is hidden here	Nameplate position is hidden here
 navigation.lua	Names in Your Language	Names in Your Language
 navigation.lua	Navigation	Navigation
@@ -663,8 +674,10 @@ navigation.lua	Route reversed, back to %s	Route reversed, back to %s
 navigation.lua	Route to Your Target	Route to Your Target
 navigation.lua	Route to the Nearest Unvisited of the Same Name	Route to the Nearest Unvisited of the Same Name
 navigation.lua	Routes from WowNav	Routes from WowNav
+navigation.lua	Safe Routes (Percent Longer)	Safe Routes (Percent Longer)
 navigation.lua	Searching a new route	Searching a new route
 navigation.lua	Searching the route again with the new road preference	Searching the route again with the new road preference
+navigation.lua	Searching the route again with the new safety setting	Searching the route again with the new safety setting
 navigation.lua	Searching the route to %s	Searching the route to %s
 navigation.lua	Ship dock to %s	Ship dock to %s
 navigation.lua	Short Range	Short Range
@@ -684,6 +697,10 @@ navigation.lua	Target is above, about %d yards.	Target is above, about %d yards.
 navigation.lua	Target is below, about %d yards.	Target is below, about %d yards.
 navigation.lua	Target position reached	Target position reached
 navigation.lua	Target the portal with soft targeting and interact with it; the route goes on after it	Target the portal with soft targeting and interact with it; the route goes on after it
+navigation.lua	The Last 10	The Last 10
+navigation.lua	The Last 10 Percent	The Last 10 Percent
+navigation.lua	The Last 5	The Last 5
+navigation.lua	The Last One	The Last One
 navigation.lua	The boarding point has no valid direction proof on this map	The boarding point has no valid direction proof on this map
 navigation.lua	The boarding point proof or the map changed; guidance ended	The boarding point proof or the map changed; guidance ended
 navigation.lua	The dock has no valid waiting point proof	The dock has no valid waiting point proof
@@ -694,6 +711,7 @@ navigation.lua	The network ends %.1f yards from the water surface position; divi
 navigation.lua	The network ends %.1f yards%s from the target; search the surroundings yourself. The last stretch is unchecked.	The network ends %.1f yards%s from the target; search the surroundings yourself. The last stretch is unchecked.
 navigation.lua	The position is approximate.	The position is approximate.
 navigation.lua	The route goes on	The route goes on
+navigation.lua	The route leads %d yards near monsters, the shortest route %d yards.	The route leads %d yards near monsters, the shortest route %d yards.
 navigation.lua	The target is no longer available; no new route	The target is no longer available; no new route
 navigation.lua	The target is on another map	The target is on another map
 navigation.lua	The target lies over several floors	The target lies over several floors
@@ -825,6 +843,8 @@ navigation.lua	trapdoor	trapdoor
 navigation.lua	unknown destination	unknown destination
 navigation.lua	unreachable	unreachable
 navigation.lua	vendor	vendor
+navigation.lua	wall	wall
+navigation.lua	wall of %s	wall of %s
 navigation.lua	water surface, diving depth %d yards	water surface, diving depth %d yards
 navigation.lua	waypoint	waypoint
 navigation.lua	waypoints	waypoints
@@ -985,6 +1005,7 @@ speech.lua	Speech Rate	Speech Rate
 speech.lua	Speech Style	Speech Style
 speech.lua	Speech Voice	Speech Voice
 speech.lua	Speech Volume	Speech Volume
+targeting.lua	%d yards	%d yards
 targeting.lua	15 Degrees in Front	15 Degrees in Front
 targeting.lua	180 Degrees in Front	180 Degrees in Front
 targeting.lua	AFK	AFK
@@ -1043,6 +1064,7 @@ targeting.lua	Only Without an Attackable Hard Target	Only Without an Attackable 
 targeting.lua	Open Target Menu	Open Target Menu
 targeting.lua	Out of Combat	Out of Combat
 targeting.lua	Pets	Pets
+targeting.lua	Ping Target	Ping Target
 targeting.lua	Players	Players
 targeting.lua	PvP Status	PvP Status
 targeting.lua	Quest Boss	Quest Boss
@@ -1086,7 +1108,11 @@ targeting.lua	Your target has no target	Your target has no target
 targeting.lua	Yours	Yours
 targeting.lua	after combat	after combat
 targeting.lua	default	default
+targeting.lua	more than %d yards	more than %d yards
 targeting.lua	not available	not available
+ui.lua	%s (%s is used by %s)	%s (%s is used by %s)
+ui.lua	%s set to %s	%s set to %s
+ui.lua	%s set to %s, in place of %s	%s set to %s, in place of %s
 ui.lua	Accept Trade	Accept Trade
 ui.lua	Accepted Quest	Accepted Quest
 ui.lua	Active	Active
@@ -1196,6 +1222,7 @@ ui.lua	Head	Head
 ui.lua	Icon	Icon
 ui.lua	Instance ID	Instance ID
 ui.lua	Interact	Interact
+ui.lua	Interact With Target	Interact With Target
 ui.lua	Interrupt Speech on Window Close	Interrupt Speech on Window Close
 ui.lua	Invalid parameters	Invalid parameters
 ui.lua	Is Boss Aura	Is Boss Aura
@@ -1286,6 +1313,7 @@ ui.lua	Resurrection	Resurrection
 ui.lua	Reward	Reward
 ui.lua	Rewards	Rewards
 ui.lua	Save	Save
+ui.lua	Say at Login When Interact With Target Has No Key	Say at Login When Interact With Target Has No Key
 ui.lua	Scope	Scope
 ui.lua	Scroll Down	Scroll Down
 ui.lua	Scroll Up	Scroll Up
@@ -1318,6 +1346,7 @@ ui.lua	Talents	Talents
 ui.lua	Template	Template
 ui.lua	Text	Text
 ui.lua	The game asks for a security confirmation for this mail that WowVision cannot reach	The game asks for a security confirmation for this mail that WowVision cannot reach
+ui.lua	The game's action %s has no key, so you cannot talk to characters or loot from the keyboard. To set it to G: press Shift+F1, open %s, and choose %s. Or give it a key of your own in the game's key bindings.	The game's action %s has no key, so you cannot talk to characters or loot from the keyboard. To set it to G: press Shift+F1, open %s, and choose %s. Or give it a key of your own in the game's key bindings.
 ui.lua	Time Mod	Time Mod
 ui.lua	To answer, press	To answer, press
 ui.lua	To pick up items in a fight, open your bags once more out of combat	To pick up items in a fight, open your bags once more out of combat
@@ -1361,21 +1390,35 @@ ui.lua	second	second
 ui.lua	seconds	seconds
 ui.lua	selected	selected
 ui.lua	timed out	timed out
+windows.lua	%d activities	%d activities
 windows.lua	%d alerts	%d alerts
 windows.lua	%d items missing	%d items missing
+windows.lua	%d members	%d members
+windows.lua	%d members (%s)	%d members (%s)
+windows.lua	%s and %d more	%s and %d more
+windows.lua	%s cannot be sold to a vendor.	%s cannot be sold to a vendor.
+windows.lua	%s, maximum	%s, maximum
+windows.lua	%s, minimum	%s, minimum
+windows.lua	%s: marked as favorite	%s: marked as favorite
+windows.lua	%s: marked as junk	%s: marked as junk
+windows.lua	%s: no longer a favorite	%s: no longer a favorite
+windows.lua	%s: no longer junk	%s: no longer junk
 windows.lua	1 alert	1 alert
 windows.lua	Accept Group Invitation	Accept Group Invitation
 windows.lua	Action Bar	Action Bar
 windows.lua	Activities	Activities
+windows.lua	Activity	Activity
 windows.lua	Add Slots	Add Slots
 windows.lua	Add to Trade	Add to Trade
 windows.lua	Alert Editor	Alert Editor
 windows.lua	Appearances	Appearances
+windows.lua	Ask to join	Ask to join
 windows.lua	At War	At War
 windows.lua	Attach to Mail	Attach to Mail
 windows.lua	Attachments	Attachments
 windows.lua	Auto Casting	Auto Casting
 windows.lua	Automatically Repair If Possible	Automatically Repair If Possible
+windows.lua	Automatically Sell Items Marked as Junk	Automatically Sell Items Marked as Junk
 windows.lua	Automatically Sell Poor Items	Automatically Sell Poor Items
 windows.lua	Away	Away
 windows.lua	Bag Controls	Bag Controls
@@ -1395,6 +1438,7 @@ windows.lua	Bottom Right Bar	Bottom Right Bar
 windows.lua	Browse Groups	Browse Groups
 windows.lua	Busy	Busy
 windows.lua	COD	COD
+windows.lua	Category	Category
 windows.lua	Challenges	Challenges
 windows.lua	Changes made here apply after the interface reloads. A Reload Interface button is at the end of the window.	Changes made here apply after the interface reloads. A Reload Interface button is at the end of the window.
 windows.lua	Channels	Channels
@@ -1419,6 +1463,7 @@ windows.lua	Craft	Craft
 windows.lua	Currency	Currency
 windows.lua	Current Color	Current Color
 windows.lua	Daily	Daily
+windows.lua	Damage	Damage
 windows.lua	Damage Dealer	Damage Dealer
 windows.lua	Delete Set	Delete Set
 windows.lua	Diet	Diet
@@ -1432,7 +1477,11 @@ windows.lua	Equipped	Equipped
 windows.lua	Expand All	Expand All
 windows.lua	Extended	Extended
 windows.lua	Favorite	Favorite
+windows.lua	Favorites	Favorites
+windows.lua	Favorites forgotten	Favorites forgotten
 windows.lua	Filtered	Filtered
+windows.lua	Forget All Favorites	Forget All Favorites
+windows.lua	Forget All Junk Marks	Forget All Junk Marks
 windows.lua	Friend request	Friend request
 windows.lua	Friends	Friends
 windows.lua	From	From
@@ -1442,6 +1491,7 @@ windows.lua	Grey	Grey
 windows.lua	Grid	Grid
 windows.lua	Group invitation accepted	Group invitation accepted
 windows.lua	Group search blocked, reload to search again	Group search blocked, reload to search again
+windows.lua	Groups	Groups
 windows.lua	Guild Bank Repair	Guild Bank Repair
 windows.lua	Guild Control	Guild Control
 windows.lua	Guild Invitation	Guild Invitation
@@ -1453,11 +1503,16 @@ windows.lua	Honorable Kills	Honorable Kills
 windows.lua	Inbox	Inbox
 windows.lua	Invalid	Invalid
 windows.lua	Invite	Invite
+windows.lua	Item Lists	Item Lists
 windows.lua	Item Quality Colors	Item Quality Colors
 windows.lua	Item Text	Item Text
 windows.lua	Item Upgrade	Item Upgrade
 windows.lua	Junk	Junk
+windows.lua	Junk marks forgotten	Junk marks forgotten
 windows.lua	Keyring	Keyring
+windows.lua	LFG Forever	LFG Forever
+windows.lua	LFG Forever cannot be opened from here, type /lfg	LFG Forever cannot be opened from here, type /lfg
+windows.lua	LFG Forever's window has changed and cannot be read	LFG Forever's window has changed and cannot be read
 windows.lua	Layout	Layout
 windows.lua	Leader	Leader
 windows.lua	Learn	Learn
@@ -1470,6 +1525,8 @@ windows.lua	Loot	Loot
 windows.lua	Macro Text	Macro Text
 windows.lua	Macros	Macros
 windows.lua	Mail	Mail
+windows.lua	Mark as Favorite	Mark as Favorite
+windows.lua	Mark as Junk	Mark as Junk
 windows.lua	Maximize	Maximize
 windows.lua	Members	Members
 windows.lua	Merchant	Merchant
@@ -1482,6 +1539,7 @@ windows.lua	Move to Bags	Move to Bags
 windows.lua	Move to Bank	Move to Bank
 windows.lua	Moved	Moved
 windows.lua	Nameplate Preview	Nameplate Preview
+windows.lua	New Items	New Items
 windows.lua	New Player Friendly	New Player Friendly
 windows.lua	Next Page	Next Page
 windows.lua	Next Reward	Next Reward
@@ -1493,6 +1551,7 @@ windows.lua	Note	Note
 windows.lua	Offline	Offline
 windows.lua	Opacity	Opacity
 windows.lua	Open	Open
+windows.lua	Open or Close LFG Forever	Open or Close LFG Forever
 windows.lua	Orange	Orange
 windows.lua	Original Color	Original Color
 windows.lua	Owner	Owner
@@ -1528,12 +1587,15 @@ windows.lua	Raid Frame Preview	Raid Frame Preview
 windows.lua	Range	Range
 windows.lua	Range Changed	Range Changed
 windows.lua	Rank Name	Rank Name
+windows.lua	Rate %d stars	Rate %d stars
+windows.lua	Rate 1 star	Rate 1 star
 windows.lua	Read	Read
 windows.lua	Ready Check	Ready Check
 windows.lua	Recipes	Recipes
 windows.lua	Red	Red
 windows.lua	Reforging	Reforging
 windows.lua	Reload Interface	Reload Interface
+windows.lua	Remove my listing	Remove my listing
 windows.lua	Repair All	Repair All
 windows.lua	Repair Item	Repair Item
 windows.lua	Repaired all items for %s.	Repaired all items for %s.
@@ -1543,22 +1605,30 @@ windows.lua	Reset Tree	Reset Tree
 windows.lua	Resistances	Resistances
 windows.lua	Right Bar	Right Bar
 windows.lua	Right Bar 2	Right Bar 2
+windows.lua	Right click menu	Right click menu
 windows.lua	Role Poll	Role Poll
 windows.lua	Roles	Roles
 windows.lua	Row	Row
 windows.lua	Search Match	Search Match
+windows.lua	Search results	Search results
+windows.lua	Searching	Searching
+windows.lua	Select Favorite	Select Favorite
+windows.lua	Select Junk	Select Junk
 windows.lua	Selected Pet	Selected Pet
 windows.lua	Sell	Sell
 windows.lua	Send Mail	Send Mail
 windows.lua	Send Money	Send Money
 windows.lua	Send To	Send To
 windows.lua	Settings	Settings
+windows.lua	Show Item Lists	Show Item Lists
 windows.lua	Sidebar Tabs	Sidebar Tabs
 windows.lua	Skill Details	Skill Details
 windows.lua	Skills	Skills
 windows.lua	Slots	Slots
 windows.lua	Social	Social
 windows.lua	Sold %d poor quality items for %s.	Sold %d poor quality items for %s.
+windows.lua	Sold marked junk and %d poor quality items for %s: %s.	Sold marked junk and %d poor quality items for %s: %s.
+windows.lua	Sold marked junk for %s: %s.	Sold marked junk for %s: %s.
 windows.lua	Sort Bags	Sort Bags
 windows.lua	Sort Bank	Sort Bank
 windows.lua	Sort By	Sort By
@@ -1572,11 +1642,20 @@ windows.lua	Statistics	Statistics
 windows.lua	Stats	Stats
 windows.lua	Subject	Subject
 windows.lua	Summon	Summon
+windows.lua	Take the favorite mark off every item?	Take the favorite mark off every item?
+windows.lua	Take the junk mark off every item?	Take the junk mark off every item?
 windows.lua	Talent Grid	Talent Grid
 windows.lua	Talents	Talents
 windows.lua	Tank	Tank
 windows.lua	Taxi	Taxi
+windows.lua	The world can refresh at any time	The world can refresh at any time
+windows.lua	The world is about to refresh	The world is about to refresh
+windows.lua	The world refreshes in %d minutes	The world refreshes in %d minutes
+windows.lua	The world refreshes in %d seconds	The world refreshes in %d seconds
+windows.lua	This item cannot be marked as a favorite.	This item cannot be marked as a favorite.
+windows.lua	This item cannot be marked as junk.	This item cannot be marked as junk.
 windows.lua	This tab is not supported yet	This tab is not supported yet
+windows.lua	To refresh now, open the WowVision menu and choose World Refresh	To refresh now, open the WowVision menu and choose World Refresh
 windows.lua	Today	Today
 windows.lua	Toy Box	Toy Box
 windows.lua	Track	Track
@@ -1588,15 +1667,36 @@ windows.lua	Trees	Trees
 windows.lua	Undo Changes	Undo Changes
 windows.lua	Unlearn	Unlearn
 windows.lua	Unlearned	Unlearned
+windows.lua	Unmark as Favorite	Unmark as Favorite
+windows.lua	Unmark as Junk	Unmark as Junk
 windows.lua	Unsaved Changes	Unsaved Changes
 windows.lua	Use	Use
 windows.lua	Warband Scenes	Warband Scenes
 windows.lua	Watched	Watched
 windows.lua	Weekly	Weekly
+windows.lua	Where is this player	Where is this player
+windows.lua	World Refresh	World Refresh
+windows.lua	World refresh cancelled	World refresh cancelled
 windows.lua	WowVision unlocked your action bars so that dragging works. You can lock them again in the game options under Action Bars.	WowVision unlocked your action bars so that dragging works. You can lock them again in the game options under Action Bars.
 windows.lua	Yellow	Yellow
 windows.lua	Yesterday	Yesterday
+windows.lua	already asked	already asked
+windows.lua	details unavailable	details unavailable
+windows.lua	friend	friend
+windows.lua	guild member	guild member
+windows.lua	has changed filters	has changed filters
+windows.lua	in %s	in %s
 windows.lua	in stock	in stock
+windows.lua	level %d	level %d
+windows.lua	level %d %s	level %d %s
+windows.lua	listing removed	listing removed
+windows.lua	lowest rating in the group: %d of 3 stars	lowest rating in the group: %d of 3 stars
+windows.lua	message unavailable	message unavailable
+windows.lua	not rated	not rated
 windows.lua	or	or
 windows.lua	rank	rank
+windows.lua	rated %d of 3 stars	rated %d of 3 stars
+windows.lua	roles: %s	roles: %s
 windows.lua	tracked	tracked
+windows.lua	welcomes new players	welcomes new players
+windows.lua	your own listing	your own listing
