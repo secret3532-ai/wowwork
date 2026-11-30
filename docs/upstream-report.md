@@ -4,7 +4,8 @@
 
 ## 상태
 
-- 아직 보내지 않았다(2026-11-19 기준). 보낼지와 언제 보낼지는 관리자가 정한다. 1번 목록은 번역 에이전트가 코드를 읽고 적은 것이고 사람이 다시 확인하지 않았다. 보내기 전에 각 코드 위치를 직접 열어 확인한다.
+- 6번의 부딪힌 물체 이름 문제는 2026-11-30에 원본 이슈 [wow-vision/WowVision#184](https://github.com/wow-vision/WowVision/issues/184)로 보냈다. 새 한국어판 담당자 `@secret3532-ai`에게 답변해 달라고 요청했고 이슈를 구독했다. 현재는 원본 관리자 답을 기다린다.
+- 그 밖의 목록은 아직 보내지 않았다. 보낼지와 언제 보낼지는 관리자가 정한다. 1번 목록은 번역 에이전트가 코드를 읽고 적은 것이고 사람이 다시 확인하지 않았다. 보내기 전에 각 코드 위치를 직접 열어 확인한다.
 - 원자료: `reviews/2026-11-05-manual-regression/upstream-raw.json`(20건, 중복 포함), `reviews/2026-11-06-final-ui/result.json`(코드 문자열).
 
 ## 1. 설명서와 실제 동작이 다른 곳
@@ -79,3 +80,9 @@
 | world/wownav.md:75 | 괄호 안 직함도 번역되므로 "aubergiste", "cuisinier"로 검색할 수 있다고 한다. 프랑스어 클라이언트의 예시라서 다른 언어 사용자에게는 그대로 맞지 않는다. "게임 언어로 된 직함" 같은 일반 표현이 낫다 | WowVision camelot/wownav/text.lua:224-234, 300-304 |
 | world/wownav.md:61 | Ctrl+Shift+N과 대상까지의 경로는 "where you stand if that is clear"에서 시작한다고 한다. 실제 조건은 서 있는 곳의 층을 가릴 수 있는지다(모호하면 "ambiguous") | WowVision camelot/wownav/module.lua:183-194 |
 | world/navigation.md:233 | "Ctrl+S before the start of a leg"는 구간 시작에서 한 번 더 뒤로 가는 동작인데, 구간 밖에서 누르라는 뜻으로도 읽힌다 | WowVision core/navigation/visited.lua:284-298 |
+
+## 6. 한국어 부딪힘 이름 데이터 (2026-11-30 원본 보고)
+
+| 기능 | 문제 | 보고와 현재 상태 |
+|------|------|------------------|
+| 부딪힌 물체 이름 말하기 | 한국어 클라이언트용 개체·건물 이름이 없어서 `Stormwind City의 벽`, `Stormwind Keep의 벽`처럼 영어 이름과 한국어 조사만 섞여 나올 수 있다 | `core/navigation/bumpLogic.lua:77-85`는 현재 언어 이름이 없으면 enUS로 대체한다. koKR `navigation.lua`에는 `wall`과 `wall of %s` 문장 틀만 있다. 원본 이슈 [wow-vision/WowVision#184](https://github.com/wow-vision/WowVision/issues/184)에 지원하는 데이터 추가 방식과 수정할 저장소를 물었고 답을 기다린다. |
